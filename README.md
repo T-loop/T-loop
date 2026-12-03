@@ -1,115 +1,78 @@
+
 # Towfiq Tokhi
-Backend Developer | Full-Stack Developer | AI Enthusiast (Python)
+### Backend Developer | Full-Stack Developer | AI Enthusiast
 
 ---
 
-## 🧠 About Me
+## About Me
 
-I am a **Computer Science graduate** focused on building **scalable backend systems, full-stack applications, and AI-powered solutions**.
+Computer Science graduate passionate about building reliable backend systems, modern web applications, and practical AI solutions.
 
-I enjoy developing **backend applications**, designing **clean system architectures**, developing **REST APIs**, and integrating **AI into real-world applications**.
+I enjoy designing clean architectures, developing REST APIs, working with databases, and turning ideas into real-world applications. My main interests are backend development, system design, and Python-based automation.
 
----
+## Tech Stack
 
-## ⚙️ Core Focus
+**Backend**
+- PHP, Node.js, Java
+- REST APIs, Microservices
 
-- 🐘 **Full-Stack Web Development**
-- ⚙️ Backend Development (PHP, Node.js, Java)
-- 🧠 AI & Automation (Python)
-- 🔗 RESTful API Design
-- 🏗️ Microservices Architecture
-- 🗄️ Database Design & Optimization
+**Frontend**
+- JavaScript, React, HTML, CSS, jQuery
 
----
+**AI & Automation**
+- Python, Data Processing, AI Integration
 
-## 💻 Tech Stack
+**Databases**
+- PostgreSQL, MySQL
 
-### ⚙️ Backend
-- 🐘 PHP
-- 🟢 Node.js
-- ☕ Java
-- 🔌 REST APIs
-- 🏗️ Microservices
+**Tools**
+- Git, Jira, Confluence
 
-### 🌐 Frontend
-- 🌍 HTML
-- 🎨 CSS
-- ⚡ JavaScript
-- 🔧 jQuery
+## Experience
 
-### 🧠 AI & Automation
-- 🐍 Python
-- 📊 Data Processing
-- 🤖 AI Integration Concepts
+### Software Developer Intern – Full-Stack
+**IT & Media Center, Hochschule RheinMain** | Apr 2025 – Oct 2025
 
-### 🗄️ Databases
-- 🐘 PostgreSQL
-- 🐬 MySQL
-  
-### 🛠️ Tools
-- 🔧 Git
-- 📋 Jira
-- 📚 Confluence
+- Developed a full-stack Stud.IP plugin using PHP, JavaScript, and MySQL.
+- Built a quiz system with authentication and leaderboards.
+- Implemented an admin dashboard with full CRUD functionality.
+- Created a Python-based Excel automation tool.
+- Contributed to the concept of an AI-powered learning platform.
 
----
+### SAP UI5 Cooperation Project
+**Aareal Bank AG** | Oct 2023 – Feb 2024
 
-## 🌍 Languages
+- Created developer guidelines and documentation for SAP UI5.
+- Collaborated with professional developers in a team environment.
 
-- 🇩🇪 German — Fluent
-- 🇬🇧 English — Fluent
-- 🇮🇷 Persian — Native
-- 🇹🇷 Turkish — Good
+### Data Management Intern
+**Derivatives Data Service GmbH** | Feb 2020 – Mar 2020
 
----
+- Used Python and PHP for data processing.
+- Organized and maintained financial datasets.
 
-## 💼 Experience
+## Education
 
-### 🏢 Software Developer Intern (Full-Stack)
+**B.Sc. Applied Computer Science**  
+Hochschule RheinMain | 2021 – 2026
 
-IT & Media Center, HSRM Wiesbaden (04/2025 – 10/2025)
+**Abitur**  
+Frobenius Gymnasium Hammelburg | 2017 – 2021
 
-- 🐘 Built a **full-stack Stud.IP plugin using PHP, JavaScript and MySQL**
-- 🎮 Developed a **quiz system with authentication & leaderboard**
-- 🧑‍💻 Implemented **admin dashboard with full CRUD functionality**
-- 📊 Built a **Python-based Excel automation tool (.exe)**
-- 🧠 Worked on concept for an **AI-based learning system**
+## Languages
 
----
+- German — Fluent
+- English — Fluent
+- Persian — Native
+- Turkish — Good
 
-### 🏦 SAP UI5 Cooperation Project
+## Career Interests
 
-Aareal Bank AG (10/2023 – 02/2024)
+Currently looking for opportunities as a **Backend Developer or Full-Stack Developer**, where I can contribute to meaningful projects, grow as an engineer, and build software that makes a difference.
 
-- 📘 Developed a **developer guideline for SAP UI5**
-- 👨‍💻 Team collaboration with professional engineers
+## Contact
+
+- Email: [towfiq.tokhi5@gmail.com](mailto:towfiq.tokhi5@gmail.com)
+- Location: Stuttgart, Germany
 
 ---
-
-### 📊 Data Management Intern
-
-Derivatives Data Service GmbH (02/2020 – 03/2020)
-
-- 🐍 **Python & 🐘 PHP** for data processing
-- 📁 Structured and managed financial datasets
-
----
-
-## 🎓 Education
-
-- 🎓 B.Sc. Applied Computer Science (2021 – 2026)
-  Hochschule RheinMain, Wiesbaden
-- 🎓 Abitur (High School Diploma)
-  Frobenius Gymnasium Hammelburg (2017 – 2021)
-
----
-
-## 🎯 Career Goal
-
-Actively looking for a **Backend / Full-Stack Developer position**
-
----
-
-## 📫 Contact
-
-- 📧 Email: towfiq.tokhi5@gmail.com
-- 📍 Germany (Stuttgart)
